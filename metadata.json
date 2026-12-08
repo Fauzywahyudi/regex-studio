@@ -1,0 +1,6 @@
+{
+  "name": "RegexStudio - Regex Builder & Schema Generator",
+  "description": "Aplikasi Regex Builder interaktif real-time dengan pengujian sampel data, visualizer kelompok tangkapan, penjelas pola mendalam, generator schema JSON/API, pustaka pola, riwayat versi, dan ekspor multi-bahasa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
